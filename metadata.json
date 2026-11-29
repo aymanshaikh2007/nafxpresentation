@@ -1,0 +1,8 @@
+{
+  "name": "Remix NafX Strategy Briefing 2026",
+  "description": "Executive presentation web app for NafX covering Website Development Market Research 2026, niche selection, interactive sample website previews, prospect scoring, and client acquisition strategy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
